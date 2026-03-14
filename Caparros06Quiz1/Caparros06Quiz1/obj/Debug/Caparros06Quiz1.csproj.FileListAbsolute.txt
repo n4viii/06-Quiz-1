@@ -1,0 +1,9 @@
+C:\Users\caparros.428518\source\repos\Caparros06Quiz1\Caparros06Quiz1\obj\Debug\Caparros06Quiz1.csproj.AssemblyReference.cache
+C:\Users\caparros.428518\source\repos\Caparros06Quiz1\Caparros06Quiz1\obj\Debug\Caparros06Quiz1.Properties.Resources.resources
+C:\Users\caparros.428518\source\repos\Caparros06Quiz1\Caparros06Quiz1\obj\Debug\Caparros06Quiz1.csproj.GenerateResource.cache
+C:\Users\caparros.428518\source\repos\Caparros06Quiz1\Caparros06Quiz1\obj\Debug\Caparros06Quiz1.csproj.CoreCompileInputs.cache
+C:\Users\caparros.428518\source\repos\Caparros06Quiz1\Caparros06Quiz1\bin\Debug\Caparros06Quiz1.exe.config
+C:\Users\caparros.428518\source\repos\Caparros06Quiz1\Caparros06Quiz1\bin\Debug\Caparros06Quiz1.exe
+C:\Users\caparros.428518\source\repos\Caparros06Quiz1\Caparros06Quiz1\bin\Debug\Caparros06Quiz1.pdb
+C:\Users\caparros.428518\source\repos\Caparros06Quiz1\Caparros06Quiz1\obj\Debug\Caparros06Quiz1.exe
+C:\Users\caparros.428518\source\repos\Caparros06Quiz1\Caparros06Quiz1\obj\Debug\Caparros06Quiz1.pdb
